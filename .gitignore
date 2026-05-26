@@ -26,12 +26,9 @@ go.work.sum
 
 # env file
 .env
-
-# Editor/IDE
  .idea/
  .vscode/
 ./release/**
 /release/*
-# Added by goreleaser init:
 dist/
 .DS_Store
